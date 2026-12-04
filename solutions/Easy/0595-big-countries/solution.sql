@@ -3,8 +3,8 @@
 -- Difficulty: Easy
 -- Tags     : Database
 -- Link     : https://leetcode.com/problems/big-countries/
--- Runtime  : 85 ms (beats 0%)
--- Memory   : 0B (beats 0%)
+-- Runtime  : 283 ms (beats 81%)
+-- Memory   : 0B (beats 100%)
 -- Language : mysql
 -- Copyright: (c) 2026 srihari2512-06. All rights reserved.
 -- Synced by: leetie
