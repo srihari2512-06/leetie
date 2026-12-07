@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 243 Solved
+## Progress Summary: 244 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -196,6 +196,7 @@
 | minimum-moves-to-equal-array-elements | Minimum Moves to Equal Array Elements | Medium | java | [Problem](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Solution](./solutions/Medium/0453-minimum-moves-to-equal-array-elements/solution.java) |
 | minimum-moves-to-equal-array-elements-ii | Minimum Moves to Equal Array Elements II | Medium | java | [Problem](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [Solution](./solutions/Medium/0462-minimum-moves-to-equal-array-elements-ii/solution.java) |
 | minimum-number-of-changes-to-make-binary-string-beautiful | Minimum Number of Changes to Make Binary String Beautiful | Medium | java | [Problem](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | [Solution](./solutions/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/solution.java) |
+| minimum-number-of-food-buckets-to-feed-the-hamsters | Minimum Number of Food Buckets to Feed the Hamsters | Medium | java | [Problem](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Solution](./solutions/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.java) |
 | minimum-positive-sum-subarray | Minimum Positive Sum Subarray | Easy | java | [Problem](https://leetcode.com/problems/minimum-positive-sum-subarray/) | [Solution](./solutions/Easy/3364-minimum-positive-sum-subarray/solution.java) |
 | minimum-swaps-to-sort-by-digit-sum | 3551. Minimum Swaps To Sort By Digit Sum | Medium | java | [Problem](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | [Solution](./solutions/Medium/3551-minimum-swaps-to-sort-by-digit-sum/solution.java) |
 | count-islands-with-total-value-divisible-by-k | 3619. Count Islands With Total Value Divisible By K | Medium | java | [Problem](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [Solution](./solutions/Medium/3619-count-islands-with-total-value-divisible-by-k/solution.java) |
