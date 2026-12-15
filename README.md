@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 251 Solved
+## Progress Summary: 252 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -106,6 +106,7 @@
 | count-pairs-of-nodes | 1782. Count Pairs Of Nodes | Hard | java | [Problem](https://leetcode.com/problems/count-pairs-of-nodes/) | [Solution](./solutions/Hard/1782-count-pairs-of-nodes/solution.java) |
 | count-zero-request-servers | Count Zero Request Servers | Medium | java | [Problem](https://leetcode.com/problems/count-zero-request-servers/) | [Solution](./solutions/Medium/2747-count-zero-request-servers/solution.java) |
 | elimination-game | Elimination Game | Medium | java | [Problem](https://leetcode.com/problems/elimination-game/) | [Solution](./solutions/Medium/0390-elimination-game/solution.java) |
+| find-all-groups-of-farmland | Find All Groups of Farmland | Medium | java | [Problem](https://leetcode.com/problems/find-all-groups-of-farmland/) | [Solution](./solutions/Medium/1992-find-all-groups-of-farmland/solution.java) |
 | find-customer-referee | Find Customer Referee | Easy | mysql | [Problem](https://leetcode.com/problems/find-customer-referee/) | [Solution](./solutions/Easy/0584-find-customer-referee/solution.sql) |
 | find-servers-that-handled-most-number-of-requests | Find Servers That Handled Most Number of Requests | Hard | cpp | [Problem](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [Solution](./solutions/Hard/1606-find-servers-that-handled-most-number-of-requests/solution.cpp) |
 | first-matching-character-from-both-ends | First Matching Character From Both Ends | Easy | java | [Problem](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Solution](./solutions/Easy/3884-first-matching-character-from-both-ends/solution.java) |
